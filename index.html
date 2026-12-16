@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101b35">
+  <title>Mini App Studio</title>
+  <link rel="stylesheet" href="/style.css">
+  <script src="https://telegram.org/js/telegram-web-app.js"></script>
+</head>
+<body>
+  <div class="shell">
+    <header class="topbar">
+      <div class="brand"><div class="brand-mark">M</div><div><strong>Mini App Studio</strong><small>Build something amazing</small></div></div>
+      <span class="status"><i></i> Workspace</span>
+    </header>
+
+    <main>
+      <section class="welcome">
+        <div class="eyebrow">YOUR CREATION SPACE</div>
+        <h1>Turn your ideas into<br><span>Telegram Mini Apps.</span></h1>
+        <p>Create, manage and publish your Mini Apps from one simple workspace.</p>
+        <div class="user-line" id="userLine">Connecting to Telegram…</div>
+      </section>
+
+      <section class="section-head">
+        <div><h2>Your projects</h2><p>Apps you have created</p></div>
+        <button id="newProjectBtn" class="primary-btn">＋ New project</button>
+      </section>
+
+      <div id="notice" class="notice" role="status"></div>
+      <section id="projects" class="projects">
+        <div class="empty-state"><div class="loader"></div><p>Loading your workspace…</p></div>
+      </section>
+
+      <section class="next-card">
+        <div class="next-icon">✦</div>
+        <div><strong>What's coming next?</strong><p>AI app generation, visual drag-and-drop builder, live preview and automatic deployment.</p></div>
+        <span class="coming">COMING SOON</span>
+      </section>
+    </main>
+    <footer>Mini App Studio <span>•</span> Early foundation build</footer>
+  </div>
+
+  <dialog id="createDialog">
+    <form id="createForm">
+      <div class="dialog-head"><div><div class="eyebrow">NEW WORKSPACE</div><h2>Create a project</h2></div><button type="button" id="closeDialog" class="close-btn">×</button></div>
+      <label for="projectName">Project name</label>
+      <input id="projectName" name="name" maxlength="50" minlength="2" placeholder="e.g. My Rewards App" required>
+      <p class="hint">You can change this later.</p>
+      <button class="primary-btn full" type="submit">Create project</button>
+    </form>
+  </dialog>
+  <script src="/app.js"></script>
+</body>
+</html>
